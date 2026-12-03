@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.sautstellaire",
   "repo": "NDesumeur/neodex-plugin-saut-stellaire",
-  "version": "2.1.0",
-  "sha256": "3a8f96eb01307dee93a2631209dddf5e9abfb4decc8d2f90eff4d3695451fa64",
-  "approvedAt": "2026-11-25T17:16:45.920Z",
+  "version": "2.1.1",
+  "sha256": "888516ef8926ba674260d832d013674a701cd77a70c11d91b9f5dbe0f0bffb07",
+  "approvedAt": "2026-12-03T13:21:55.546Z",
   "neobase": ">=4.0.0",
-  "signature": "FboCgblnh7hQY7M0ooj2pUdYd15TNOcHtsmrGJiZDZfrC8LBJMzQB4DH3nEuhRPXCPOG0wGxOkqJrY8yvu+hCA=="
+  "signature": "1XpYBB3T+PVJc7BGlLveUhMx/I0grTjIc1Kz4CwUGpA11en8N6W0WJT/1i7ICeRh0EpgGLXAYZLB8T1a9p1XDw=="
 }
